@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SecureGate
 
 SecureGate is a full-stack MERN account authentication and session security platform.
@@ -33,3 +34,6 @@ The API runs on `http://localhost:5000` and is available at `/api`.
 ## Admin setup
 
 Set `ADMIN_EMAIL` and `ADMIN_PASSWORD` in `server/.env`. SecureGate seeds this controlled administrator account when the server starts if it does not already exist.
+=======
+# SecureGate
+>>>>>>> 3ed624d75caec39b3c5b13f41a00d70a36ba0b24
